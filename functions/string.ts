@@ -1,3 +1,1 @@
-const clean = (path: string): string => path.replace(/^\/|\.html$/gi, "");
-
-export { clean };
+export const clean = (path: string): string => path.replace(/^\/|\.html$/gi, "");
